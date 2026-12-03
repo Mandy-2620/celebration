@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Decoration packages | Eventplan</title>
+  <link rel="icon" href="favicon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@400..800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#fbf3e6] font-['Inter',sans-serif] text-[#1c1410]">
+
+  <!-- !-----! WHATSAPP BUTTON !-----! -->
+  <a href="https://wa.me/2348061789858" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"
+    class="fixed bottom-5 right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#25d366] shadow-lg hover:scale-110 transition">
+    <svg viewBox="0 0 32 32" width="30" height="30" fill="#fff" aria-hidden="true">
+      <path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.8 6.5L3 29l6.7-1.8c1.9 1 4.1 1.6 6.3 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3zm0 23.7c-2 0-3.9-.5-5.6-1.5l-.4-.2-4 1.1 1.1-3.9-.3-.4C5.7 19.9 5.2 18 5.2 16 5.2 10.1 10.1 5.2 16 5.2S26.8 10.1 26.8 16 21.9 26.7 16 26.7zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.3.2-1.5-.1-.2-.3-.3-.6-.4z" />
+    </svg>
+  </a>
+
+  <!-- !-----! NAVBAR !-----! -->
+  <div class="sticky top-0 z-30 border-b border-[#ead9c4] bg-[#fbf3e6]/90 backdrop-blur">
+    <div class="mx-auto flex h-[74px] max-w-[1180px] items-center justify-between px-7">
+      <a href="#" class="flex items-center gap-3 font-['Syne'] text-[22px] font-extrabold">
+        <img src="logo.png" alt="logo" class="h-9 w-9">
+        Event<span class="text-[#d9582b]">plan</span>
+      </a>
+      <div class="hidden gap-7 text-sm font-semibold md:flex">
+         <a href="../home/home.html" class="text-[#6b5d52] hover:text-[#1c1410]">Home</a>
+        <a href="../food/food.html" class="text-[#6b5d52] hover:text-[#1c1410]">Food booking</a>
+        <a href="../decoration/decoration.html" class="border-b-2 border-[#d9582b] pb-1 text-[#1c1410]">Decorations</a>
+        <a href="../my bookings/my bookings.html" class="text-[#6b5d52] hover:text-[#1c1410]">My bookings</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- !-----! HERO !-----! -->
+     <div class="mx-auto flex max-w-[1180px] flex-col items-center gap-12 px-7 pb-10 pt-16 lg:flex-row">
+
+    <!-- Text side -->
+    <div class="w-full lg:w-[55%]">
+      <span class="mb-3 block text-xs font-bold uppercase tracking-widest text-[#d9582b]">Decoration packages</span>
+      <h1 class="mb-6 font-['Syne'] text-5xl font-extrabold leading-[0.95] md:text-6xl">
+        Decoration <span class="text-[#d9582b]">packages</span>
+      </h1>
+      <p class="mb-8 max-w-[480px] text-lg text-[#6b5d52]">Pick a ready-made package or request a custom theme. We handle setup at your venue on the day of your event.</p>
+      <div class="flex flex-wrap gap-3">
+        <a href="#packages" class="rounded-full bg-[#1c1410] px-7 py-4 font-bold text-[#fbf3e6] hover:bg-[#d9582b]">Browse packages →</a>
+        <a href="#quote" class="rounded-full border-2 border-[#1c1410] px-7 py-4 font-bold hover:bg-[#1c1410] hover:text-[#fbf3e6]">Request a quote</a>
+      </div>
+    </div>
+
+    <!-- Photo side -->
+    <div class="flex w-full items-center gap-3 lg:w-[45%]">
+      <div class="h-[340px] flex-1 overflow-hidden rounded-3xl ">
+        <img src="wedding.jpg" alt="Wedding setup" class="h-full w-full object-cover">
+      </div>
+      <div class="h-[260px] flex-1 overflow-hidden rounded-3xl">
+        <img src="birthday.jpg" alt="Birthday setup" class="h-full w-full object-cover">
+      </div>
+      <div class="h-[300px] flex-1 overflow-hidden rounded-3xl">
+        <img src="engagement.jpg" alt="Engagement setup" class="h-full w-full object-cover">
+      </div>
+    </div>
+
+  </div>
+
+  <!-- !-----! PACKAGES HEADING !-----! -->
+  <div id="packages" class="pt-14">
+    <div class="mx-auto max-w-[1180px] px-7">
+      <span class="mb-3 block text-xs font-bold uppercase tracking-widest text-[#d9582b]">Our packages</span>
+      <h2 class="mb-3 font-['Syne'] text-5xl font-extrabold md:text-6xl">Find your setup</h2>
+      <p class="mb-8 max-w-[520px] text-[#6b5d52]">Choose a category below. Each package includes setup and clean-up on the day.</p>
+    </div>
+
+    <!-- !-----! FILTER BAR !-----! -->
+    <div class="sticky top-[74px] z-20 mb-10 border-b border-[#ead9c4] bg-[#fbf3e6] py-4">
+      <div class="mx-auto flex max-w-[1180px] flex-wrap justify-center gap-2.5 px-7">
+        <button class="filter rounded-full border-2 border-[#d9582b] bg-[#d9582b] px-4 py-2.5 text-sm font-bold text-white" data-filter="all">All</button>
+        <button class="filter rounded-full border-2 border-[#ead9c4] bg-[#fffdf8] px-4 py-2.5 text-sm font-bold hover:border-[#1c1410]" data-filter="wedding">Wedding</button>
+        <button class="filter rounded-full border-2 border-[#ead9c4] bg-[#fffdf8] px-4 py-2.5 text-sm font-bold hover:border-[#1c1410]" data-filter="engagement">Engagement</button>
+        <button class="filter rounded-full border-2 border-[#ead9c4] bg-[#fffdf8] px-4 py-2.5 text-sm font-bold hover:border-[#1c1410]" data-filter="birthday">Birthday</button>
+        <button class="filter rounded-full border-2 border-[#ead9c4] bg-[#fffdf8] px-4 py-2.5 text-sm font-bold hover:border-[#1c1410]" data-filter="baby">Baby shower</button>
+        <button class="filter rounded-full border-2 border-[#ead9c4] bg-[#fffdf8] px-4 py-2.5 text-sm font-bold hover:border-[#1c1410]" data-filter="graduation">Graduation</button>
+        <button class="filter rounded-full border-2 border-[#ead9c4] bg-[#fffdf8] px-4 py-2.5 text-sm font-bold hover:border-[#1c1410]" data-filter="corporate">Corporate</button>
+      </div>
+    </div>
+
+    <div class="mx-auto max-w-[1180px] px-7">
+
+      <!-- !-----! 01 WEDDING CLASSIC !-----! -->
+      <div class="package flex flex-wrap items-center gap-14 border-b border-dashed border-[#ead9c4] py-14" data-category="wedding">
+        <div class="relative h-[400px] min-w-[300px] flex-1 overflow-hidden rounded-[36px] bg-gradient-to-br from-[#e9b8a0] to-[#d9582b]">
+          <img src="wedding.jpg" alt="Wedding Classic" class="h-full w-full object-cover" >
+          <span class="absolute left-6 top-5 font-['Syne'] text-6xl font-extrabold text-white">01</span>
+        </div>
+        <div class="min-w-[300px] flex-1">
+          <span class="mb-2.5 block text-xs font-bold uppercase tracking-widest text-[#d9582b]">Wedding</span>
+          <h3 class="mb-4 font-['Syne'] text-5xl font-extrabold leading-none">Wedding Classic</h3>
+          <p class="mb-5 max-w-[460px] text-[#6b5d52]">Ivory draping, floral centerpieces, and candlelight for an elegant look.</p>
+          <div class="mb-6 flex flex-wrap gap-2.5">
+            <span class="rounded-full border border-[#ead9c4] bg-[#fffdf8] px-3.5 py-1.5 text-[13px] font-semibold">50 to 200 guests</span>
+            <span class="rounded-full border border-[#ead9c4] bg-[#fffdf8] px-3.5 py-1.5 text-[13px] font-semibold">Setup 3 hours before</span>
+          </div>
+          <div class="mb-6 flex flex-wrap gap-6">
+            <div class="min-w-[200px] flex-1">
+              <h4 class="mb-2.5 text-xs font-bold uppercase tracking-widest text-[#6b5d52]">Included</h4>
+              <div class="space-y-1.5 text-[15px]">
+                <div>✦ Draped ivory backdrop</div>
+                <div>✦ Floral arch or photo wall</div>
+                <div>✦ White linen table runners</div>
+                <div>✦ Floral centerpieces for 6 tables</div>
+                <div>✦ Candle lanterns and tea lights</div>
+                <div>✦ Ivory chair sashes</div>
+              </div>
+            </div>
+            <div class="min-w-[200px] flex-1">
+              <h4 class="mb-2.5 text-xs font-bold uppercase tracking-widest text-[#6b5d52]">Not included</h4>
+              <div class="space-y-1.5 text-[15px] text-[#6b5d52]">
+                <div>– Tables and chair</div>
+                <div>– Venue hire and generator</div>
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-5">
+            <div class="font-['Syne'] text-4xl font-extrabold">₦150,000</div>
+            <a href="#quote" data-package="Wedding Classic" class="rounded-full bg-[#d9582b] px-6 py-3.5 font-bold text-white hover:bg-[#a93d17]">Choose package</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- !-----! 02 ENGAGEMENT ELEGANCE !-----! -->
+      <div class="package flex flex-row-reverse flex-wrap items-center gap-14 border-b border-dashed border-[#ead9c4] py-14" data-category="engagement">
+        <div class="relative h-[400px] min-w-[300px] flex-1 overflow-hidden rounded-[36px] bg-gradient-to-br from-[#e9b8a0] to-[#d9582b]">
+          <img src="engagement.jpg" alt="Engagement Elegance" class="h-full w-full object-cover">
+          <span class="absolute left-6 top-5 font-['Syne'] text-6xl font-extrabold text-white">02</span>
+        </div>
+        <div class="min-w-[300px] flex-1">
+          <span class="mb-2.5 block text-xs font-bold uppercase tracking-widest text-[#d9582b]">Engagement</span>
+          <h3 class="mb-4 font-['Syne'] text-5xl font-extrabold leading-none">Engagement Elegance</h3>
+          <p class="mb-5 max-w-[460px] text-[#6b5d52]">Soft blush draping with gold candle stands and rose centerpieces.</p>
+          <div class="mb-6 flex flex-wrap gap-2.5">
+            <span class="rounded-full border border-[#ead9c4] bg-[#fffdf8] px-3.5 py-1.5 text-[13px] font-semibold">30 to 120 guests</span>
+            <span class="rounded-full border border-[#ead9c4] bg-[#fffdf8] px-3.5 py-1.5 text-[13px] font-semibold">Setup 2 hours before</span>
+          </div>
+          <div class="mb-6 flex flex-wrap gap-6">
+            <div class="min-w-[200px] flex-1">
+              <h4 class="mb-2.5 text-xs font-bold uppercase tracking-widest text-[#6b5d52]">Included</h4>
+              <div class="space-y-1.5 text-[15px]">
+                <div>✦ Blush fabric backdrop</div>
+                <div>✦ Gold candle stands (pair)</div>
+                <div>✦ Rose centerpieces for 5 tables</div>
+                <div>✦ Welcome sign with your names</div>
+              </div>
+            </div>
+            <div class="min-w-[200px] flex-1">
+              <h4 class="mb-2.5 text-xs font-bold uppercase tracking-widest text-[#6b5d52]">Not included</h4>
+              <div class="space-y-1.5 text-[15px] text-[#6b5d52]">
+                <div>– Tables and chairs</div>
+                <div>– Live flowers beyond centerpieces</div>
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-5">
+            <div class="font-['Syne'] text-4xl font-extrabold">₦120,000</div>
+            <a href="#quote" data-package="Engagement Elegance" class="rounded-full bg-[#d9582b] px-6 py-3.5 font-bold text-white hover:bg-[#a93d17]">Choose package</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- !-----! 03 BIRTHDAY BALLOONS !-----! -->
+      <div class="package flex flex-wrap items-center gap-14 border-b border-dashed border-[#ead9c4] py-14" data-category="birthday">
+        <div class="relative h-[400px] min-w-[300px] flex-1 overflow-hidden rounded-[36px] bg-gradient-to-br from-[#e9b8a0] to-[#d9582b]">
+          <img src="birthday.jpg" alt="Birthday Balloons" class="h-full w-full object-cover" >
+          <span class="absolute left-6 top-5 font-['Syne'] text-6xl font-extrabold text-white">03</span>
+        </div>
+        <div class="min-w-[300px] flex-1">
+          <span class="mb-2.5 block text-xs font-bold uppercase tracking-widest text-[#d9582b]">Birthday</span>
+          <h3 class="mb-4 font-['Syne'] text-5xl font-extrabold leading-none">Birthday ballons</h3>
+          <p class="mb-5 max-w-[460px] text-[#6b5d52]">A bright, playful setup with balloon arches and columns your guests will love.</p>
+          <div class="mb-6 flex flex-wrap gap-2.5">
+            <span class="rounded-full border border-[#ead9c4] bg-[#fffdf8] px-3.5 py-1.5 text-[13px] font-semibold">20 to 100 guests</span>
+            <span class="rounded-full border border-[#ead9c4] bg-[#fffdf8] px-3.5 py-1.5 text-[13px] font-semibold">Setup 2 hours before</span>
+          </div>
+          <div class="mb-6 flex flex-wrap gap-6">
+            <div class="min-w-[200px] flex-1">
+              <h4 class="mb-2.5 text-xs font-bold uppercase tracking-widest text-[#6b5d52]">Included</h4>
+              <div class="space-y-1.5 text-[15px]">
+                <div>✦ Balloon arch (about 3 m)</div>
+                <div>✦ Balloon columns at the entrance</div>
+                <div>✦ Themed backdrop</div>
+                <div>✦ Table balloon bouquets</div>
+                <div>✦ Happy birthday banner</div>
+              </div>
+            </div>
+            <div class="min-w-[200px] flex-1">
+              <h4 class="mb-2.5 text-xs font-bold uppercase tracking-widest text-[#6b5d52]">Not included</h4>
+              <div class="space-y-1.5 text-[15px] text-[#6b5d52]">
+                <div>– Table, chairs and cake table</div>
+                <div>– Balloon pump or helium</div>
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-5">
+            <div class="font-['Syne'] text-4xl font-extrabold">₦80,000</div>
+            <a href="#quote" data-package="Birthday ballons" class="rounded-full bg-[#d9582b] px-6 py-3.5 font-bold text-white hover:bg-[#a93d17]">Choose package</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- !-----! 04 BABY SHOWER PASTEL !-----! -->
+      <div class="package flex flex-row-reverse flex-wrap items-center gap-14 border-b border-dashed border-[#ead9c4] py-14" data-category="baby">
+        <div class="relative h-[400px] min-w-[300px] flex-1 overflow-hidden rounded-[36px] bg-gradient-to-br from-[#e9b8a0] to-[#d9582b]">
+          <img src="baby%20shower.jpg" alt="Baby Shower Pastel" class="h-full w-full object-cover" >
+          <span class="absolute left-6 top-5 font-['Syne'] text-6xl font-extrabold text-white">04</span>
+        </div>
+        <div class="min-w-[300px] flex-1">
+          <span class="mb-2.5 block text-xs font-bold uppercase tracking-widest text-[#d9582b]">Baby shower</span>
+          <h3 class="mb-4 font-['Syne'] text-5xl font-extrabold leading-none">Baby Shower Pastel</h3>
+          <p class="mb-5 max-w-[460px] text-[#6b5d52]">A soft, cheerful setup with pastel balloons, clouds, and bunting.</p>
+          <div class="mb-6 flex flex-wrap gap-2.5">
+            <span class="rounded-full border border-[#ead9c4] bg-[#fffdf8] px-3.5 py-1.5 text-[13px] font-semibold">20 to 80 guests</span>
+            <span class="rounded-full border border-[#ead9c4] bg-[#fffdf8] px-3.5 py-1.5 text-[13px] font-semibold">Setup 2 hours before</span>
+          </div>
+          <div class="mb-6 flex flex-wrap gap-6">
+            <div class="min-w-[200px] flex-1">
+              <h4 class="mb-2.5 text-xs font-bold uppercase tracking-widest text-[#6b5d52]">Included</h4>
+              <div class="space-y-1.5 text-[15px]">
+                <div>✦ Cloud backdrop</div>
+                <div>✦ Pastel balloon garland</div>
+                <div>✦ Bunting across the room</div>
+                <div>✦ Cake table backdrop</div>
+              </div>
+            </div>
+            <div class="min-w-[200px] flex-1">
+              <h4 class="mb-2.5 text-xs font-bold uppercase tracking-widest text-[#6b5d52]">Not included</h4>
+              <div class="space-y-1.5 text-[15px] text-[#6b5d52]">
+                <div>– Tables and chair</div>
+                <div>– Balloon helium</div>
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-5">
+            <div class="font-['Syne'] text-4xl font-extrabold">₦70,000</div>
+            <a href="#quote" data-package="Baby Shower Pastel" class="rounded-full bg-[#d9582b] px-6 py-3.5 font-bold text-white hover:bg-[#a93d17]">Choose package</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- !-----! 05 GRADUATION PARTY !-----! -->
+      <div class="package flex flex-wrap items-center gap-14 border-b border-dashed border-[#ead9c4] py-14" data-category="graduation">
+        <div class="relative h-[400px] min-w-[300px] flex-1 overflow-hidden rounded-[36px] bg-gradient-to-br from-[#e9b8a0] to-[#d9582b]">
+          <img src="graduation.jpg" alt="Graduation Party" class="h-full w-full object-cover">
+          <span class="absolute left-6 top-5 font-['Syne'] text-6xl font-extrabold text-white">05</span>
+        </div>
+        <div class="min-w-[300px] flex-1">
+          <span class="mb-2.5 block text-xs font-bold uppercase tracking-widest text-[#d9582b]">Graduation</span>
+          <h3 class="mb-4 font-['Syne'] text-5xl font-extrabold leading-none">Graduation Party</h3>
+          <p class="mb-5 max-w-[460px] text-[#6b5d52]">A proud, celebratory setup for graduation day.</p>
+          <div class="mb-6 flex flex-wrap gap-2.5">
+            <span class="rounded-full border border-[#ead9c4] bg-[#fffdf8] px-3.5 py-1.5 text-[13px] font-semibold">20 to 150 guests</span>
+            <span class="rounded-full border border-[#ead9c4] bg-[#fffdf8] px-3.5 py-1.5 text-[13px] font-semibold">Setup 3 hours before</span>
+          </div>
+          <div class="mb-6 flex flex-wrap gap-6">
+            <div class="min-w-[200px] flex-1">
+              <h4 class="mb-2.5 text-xs font-bold uppercase tracking-widest text-[#6b5d52]">Included</h4>
+              <div class="space-y-1.5 text-[15px]">
+                <div>✦ Congratulations backdrop</div>
+                <div>✦ Balloon bouquets in school colors</div>
+                <div>✦ Photo corner with props</div>
+                <div>✦ Table centerpieces for 6 tables</div>
+              </div>
+            </div>
+            <div class="min-w-[200px] flex-1">
+              <h4 class="mb-2.5 text-xs font-bold uppercase tracking-widest text-[#6b5d52]">Not included</h4>
+              <div class="space-y-1.5 text-[15px] text-[#6b5d52]">
+                <div>– Tables and chair</div>
+                <div>– Food and drinks</div>
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-5">
+            <div class="font-['Syne'] text-4xl font-extrabold">₦95,000</div>
+            <a href="#quote" data-package="Graduation Party" class="rounded-full bg-[#d9582b] px-6 py-3.5 font-bold text-white hover:bg-[#a93d17]">Choose package</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- !-----! 06 CORPORATE CLEAN !-----! -->
+      <div class="package flex flex-row-reverse flex-wrap items-center gap-14 py-14" data-category="corporate">
+        <div class="relative h-[400px] min-w-[300px] flex-1 overflow-hidden rounded-[36px] bg-gradient-to-br from-[#e9b8a0] to-[#d9582b]">
+          <img src="corporate.jpg" alt="Corporate Clean" class="h-full w-full object-cover" onerror="this.remove()">
+          <span class="absolute left-6 top-5 font-['Syne'] text-6xl font-extrabold text-white">06</span>
+        </div>
+        <div class="min-w-[300px] flex-1">
+          <span class="mb-2.5 block text-xs font-bold uppercase tracking-widest text-[#d9582b]">Corporate</span>
+          <h3 class="mb-4 font-['Syne'] text-5xl font-extrabold leading-none">Corporate Clean</h3>
+          <p class="mb-5 max-w-[460px] text-[#6b5d52]">A sharp, branded setup for launches, award nights, and meetings.</p>
+          <div class="mb-6 flex flex-wrap gap-2.5">
+            <span class="rounded-full border border-[#ead9c4] bg-[#fffdf8] px-3.5 py-1.5 text-[13px] font-semibold">50 to 300 guests</span>
+            <span class="rounded-full border border-[#ead9c4] bg-[#fffdf8] px-3.5 py-1.5 text-[13px] font-semibold">Setup 3 hours before</span>
+          </div>
+          <div class="mb-6 flex flex-wrap gap-6">
+            <div class="min-w-[200px] flex-1">
+              <h4 class="mb-2.5 text-xs font-bold uppercase tracking-widest text-[#6b5d52]">Included</h4>
+              <div class="space-y-1.5 text-[15px]">
+                <div>✦ Branded stage backdrop with your logo</div>
+                <div>✦ Stage skirting</div>
+                <div>✦ Registration table decor</div>
+                <div>✦ Lectern cover</div>
+              </div>
+            </div>
+            <div class="min-w-[200px] flex-1">
+              <h4 class="mb-2.5 text-xs font-bold uppercase tracking-widest text-[#6b5d52]">Not included</h4>
+              <div class="space-y-1.5 text-[15px] text-[#6b5d52]">
+                <div>– Logo printing (quoted separately)</div>
+                <div>– Audio and lighting equipment</div>
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-5">
+            <div class="font-['Syne'] text-4xl font-extrabold">₦110,000</div>
+            <a href="#quote" data-package="Corporate Clean" class="rounded-full bg-[#d9582b] px-6 py-3.5 font-bold text-white hover:bg-[#a93d17]">Choose package</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- !-----! ADD-ONS !-----! -->
+  <div class="mt-10 bg-[#d9582b] py-24 text-white">
+    <div class="mx-auto max-w-[1180px] px-7">
+      <span class="mb-3 block text-xs font-bold uppercase tracking-widest text-[#f4b942]">Add-ons</span>
+      <h2 class="mb-3 font-['Syne'] text-5xl font-extrabold md:text-6xl">Make it yours</h2>
+      <p class="mb-10 max-w-[520px] text-[#ffe9dc]">Add any of these to a package when you request your quote.</p>
+      <div class="flex flex-wrap gap-4">
+        <div class="min-w-[200px] flex-1 rounded-[26px] border border-white/25 bg-white/10 p-7">
+          <b class="mb-3.5 block font-['Syne'] text-3xl font-extrabold text-[#f4b942]">₦25,000</b>
+          <h4 class="mb-1.5 text-[17px] font-bold">Extra balloon arch</h4>
+          <p class="text-sm opacity-90">A second arch for the photo area or entrance.</p>
+        </div>
+        <div class="min-w-[200px] flex-1 rounded-[26px] border border-white/25 bg-white/10 p-7">
+          <b class="mb-3.5 block font-['Syne'] text-3xl font-extrabold text-[#f4b942]">₦30,000</b>
+          <h4 class="mb-1.5 text-[17px] font-bold">Photo booth backdrop</h4>
+          <p class="text-sm opacity-90">Props and a branded frame for guest photos.</p>
+        </div>
+        <div class="min-w-[200px] flex-1 rounded-[26px] border border-white/25 bg-white/10 p-7">
+          <b class="mb-3.5 block font-['Syne'] text-3xl font-extrabold text-[#f4b942]">₦5,000</b>
+          <h4 class="mb-1.5 text-[17px] font-bold">Table linens</h4>
+          <p class="text-sm opacity-90">Linen covers for guest and head tables, per table.</p>
+        </div>
+        <div class="min-w-[200px] flex-1 rounded-[26px] border border-white/25 bg-white/10 p-7">
+          <b class="mb-3.5 block font-['Syne'] text-3xl font-extrabold text-[#f4b942]">₦10,000</b>
+          <h4 class="mb-1.5 text-[17px] font-bold">Custom name or wording</h4>
+          <p class="text-sm opacity-90">Names, dates or a message on the backdrop.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- !-----! HOW IT WORKS !-----! -->
+  <div class="py-28">
+    <div class="mx-auto max-w-[1180px] px-7">
+      <span class="mb-3 block text-xs font-bold uppercase tracking-widest text-[#d9582b]">How it works</span>
+      <h2 class="mb-14 font-['Syne'] text-5xl font-extrabold md:text-6xl">From first message<br>to event day</h2>
+      <div class="flex flex-wrap gap-x-5 gap-y-10">
+        <div class="min-w-[150px] flex-1 text-center">
+          <div class="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-full border-[3px] border-[#d9582b] bg-[#fffdf8] font-['Syne'] text-xl font-extrabold text-[#d9582b]">1</div>
+          <h3 class="mb-2 font-['Syne'] text-lg font-bold">Choose</h3>
+          <p class="text-sm text-[#6b5d52]">Pick a package or ask for a custom theme.</p>
+        </div>
+        <div class="min-w-[150px] flex-1 text-center">
+          <div class="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-full border-[3px] border-[#8fa98b] bg-[#fffdf8] font-['Syne'] text-xl font-extrabold text-[#8fa98b]">2</div>
+          <h3 class="mb-2 font-['Syne'] text-lg font-bold">Check date</h3>
+          <p class="text-sm text-[#6b5d52]">We confirm that we're free on your event date.</p>
+        </div>
+        <div class="min-w-[150px] flex-1 text-center">
+          <div class="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-full border-[3px] border-[#f4b942] bg-[#fffdf8] font-['Syne'] text-xl font-extrabold text-[#b57d0b]">3</div>
+          <h3 class="mb-2 font-['Syne'] text-lg font-bold">Pay deposit</h3>
+          <p class="text-sm text-[#6b5d52]">Pay 50% to reserve your date.</p>
+        </div>
+        <div class="min-w-[150px] flex-1 text-center">
+          <div class="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-full border-[3px] border-[#8fa98b] bg-[#fffdf8] font-['Syne'] text-xl font-extrabold text-[#8fa98b]">4</div>
+          <h3 class="mb-2 font-['Syne'] text-lg font-bold">Confirm details</h3>
+          <p class="text-sm text-[#6b5d52]">We confirm colors, wording and venue 7 days before.</p>
+        </div>
+        <div class="min-w-[150px] flex-1 text-center">
+          <div class="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-full border-[3px] border-[#d9582b] bg-[#fffdf8] font-['Syne'] text-xl font-extrabold text-[#d9582b]">5</div>
+          <h3 class="mb-2 font-['Syne'] text-lg font-bold">Event day</h3>
+          <p class="text-sm text-[#6b5d52]">We set up and clear everything after the event.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- !-----! PAST WORK !-----! -->
+  <div class="pb-28">
+    <div class="mx-auto max-w-[1180px] px-7">
+      <span class="mb-3 block text-xs font-bold uppercase tracking-widest text-[#d9582b]">Past work</span>
+      <h2 class="mb-3 font-['Syne'] text-5xl font-extrabold md:text-6xl">Recent setups</h2>
+      <p class="mb-10 text-[#6b5d52]">Some of our recent setups.</p>
+      <div class="flex flex-wrap gap-4">
+        <video controls muted src="decvid.mp4" class="h-[280px] min-w-[280px] flex-1 rounded-3xl bg-[#8fa98b] object-cover"></video>
+        <img src="decimg1.jpg" alt="Past setup" class="h-[380px] min-w-[280px] flex-1 rounded-3xl bg-[#8fa98b] object-cover" onerror="this.remove()">
+        <video controls muted src="decvid1.mp4" class="h-[220px] min-w-[280px] flex-1 rounded-3xl bg-[#f4b942] object-cover"></video>
+        <img src="decimg2.jpg" alt="Past setup" class="h-[320px] min-w-[280px] flex-1 rounded-3xl bg-[#8fa98b] object-cover" onerror="this.remove()">
+        <video controls muted src="decvid2.mp4" class="h-[380px] min-w-[280px] flex-1 rounded-3xl bg-[#8fa98b] object-cover"></video>
+        <img src="decimg3.jpg" alt="Past setup" class="h-[280px] min-w-[280px] flex-1 rounded-3xl bg-[#d9582b] object-cover" onerror="this.remove()">
+      </div>
+    </div>
+  </div>
+
+  <!-- !-----! FAQ !-----! -->
+  <div class="pb-28">
+    <div class="mx-auto flex max-w-[1180px] flex-wrap items-start gap-16 px-7">
+      <div class="min-w-[280px] flex-1">
+        <span class="mb-3 block text-xs font-bold uppercase tracking-widest text-[#d9582b]">FAQ</span>
+        <h2 class="mb-4 font-['Syne'] text-5xl font-extrabold">Good to know</h2>
+        <p class="text-lg text-[#6b5d52]">Can't find your answer? Contact us below.</p>
+      </div>
+
+      <div class="min-w-[300px] flex-[1.5]">
+        <details class="group border-b-2 border-[#ead9c4] py-5" open>
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-['Syne'] text-xl font-bold">
+            How early should I book?
+            <span class="text-2xl group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3.5 max-w-[560px] text-[#6b5d52]">We recommend booking 4 to 6 weeks ahead, especially for weekends and public holidays.</p>
+        </details>
+
+        <details class="group border-b-2 border-[#ead9c4] py-5">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-['Syne'] text-xl font-bold">
+            Can I change a package?
+            <span class="text-2xl group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3.5 max-w-[560px] text-[#6b5d52]">Yes. You can change colors, flowers, wording or add items. Tell us what you want when you request your quote.</p>
+        </details>
+
+        <details class="group border-b-2 border-[#ead9c4] py-5">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-['Syne'] text-xl font-bold">
+            Do you provide tables, chairs or linens?
+            <span class="text-2xl group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3.5 max-w-[560px] text-[#6b5d52]">Tables and chairs are not in the base packages. Linens can be added as an add-on. Tell us what you need and we'll include it in your quote.</p>
+        </details>
+
+        <details class="group border-b-2 border-[#ead9c4] py-5">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-['Syne'] text-xl font-bold">
+            What if my event is outdoors?
+            <span class="text-2xl group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3.5 max-w-[560px] text-[#6b5d52]">Balloons and fabric need shelter from wind and rain. We'll suggest a plan for outdoor events, and we may need a covered area for some items.</p>
+        </details>
+
+        <details class="group border-b-2 border-[#ead9c4] py-5">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-['Syne'] text-xl font-bold">
+            Do you set up at the venue?
+            <span class="text-2xl group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3.5 max-w-[560px] text-[#6b5d52]">Yes. Our team sets up at your venue and clears everything after the event. Send us the venue address and access details when you book.</p>
+        </details>
+
+        <details class="group border-b-2 border-[#ead9c4] py-5">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-['Syne'] text-xl font-bold">
+            What if I need to move my event date?
+            <span class="text-2xl group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3.5 max-w-[560px] text-[#6b5d52]">Contact us as soon as possible. We'll try to move your booking if we're available on the new date.</p>
+        </details>
+
+        <details class="group border-b-2 border-[#ead9c4] py-5">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-['Syne'] text-xl font-bold">
+            Do you deliver outside the city?
+            <span class="text-2xl group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3.5 max-w-[560px] text-[#6b5d52]">Yes, for an extra transport fee. Include the venue location in your quote request and we'll send you the total.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <!-- !-----! QUOTE FORM !-----! -->
+  <div id="quote" class="pb-28">
+    <div class="mx-auto max-w-[1180px] px-7">
+      <div class="flex flex-wrap overflow-hidden rounded-[40px] border border-[#ead9c4] bg-[#fffdf8]">
+
+        <div class="flex min-w-[300px] flex-1 flex-col justify-between gap-10 bg-gradient-to-br from-[#d9582b] to-[#f4b942] p-10 text-white md:p-14">
+          <div>
+            <span class="mb-3 block text-xs font-bold uppercase tracking-widest text-[#fff3d6]">Request a quote</span>
+            <h2 class="mb-4 font-['Syne'] text-5xl font-extrabold leading-none">Tell us about your day.</h2>
+            <p class="mb-3 opacity-95">We'll reply within 24 hours to confirm availability and send the total price.</p>
+            <p class="opacity-95">Not sure yet? Describe your event in the notes and we'll suggest a package.</p>
+          </div>
+          <div class="font-['Syne'] text-[120px] font-extrabold leading-[0.8] opacity-30">✦</div>
+        </div>
+
+        <form onsubmit="sendRequest(event)" class="flex min-w-[300px] flex-[1.3] flex-wrap gap-4 p-8 md:p-12">
+          <div class="flex min-w-[220px] flex-1 flex-col">
+            <label for="name" class="mb-2 text-xs font-bold uppercase tracking-wider text-[#6b5d52]">Full name</label>
+            <input id="name" type="text" required class="rounded-2xl border-2 border-[#ead9c4] bg-[#fbf3e6] px-4 py-3.5 focus:border-[#d9582b] focus:outline-none">
+          </div>
+          <div class="flex min-w-[220px] flex-1 flex-col">
+            <label for="phone" class="mb-2 text-xs font-bold uppercase tracking-wider text-[#6b5d52]">Phone / WhatsApp</label>
+            <input id="phone" type="tel" required class="rounded-2xl border-2 border-[#ead9c4] bg-[#fbf3e6] px-4 py-3.5 focus:border-[#d9582b] focus:outline-none">
+          </div>
+          <div class="flex min-w-[220px] flex-1 flex-col">
+            <label for="package" class="mb-2 text-xs font-bold uppercase tracking-wider text-[#6b5d52]">Package</label>
+            <select id="package" required class="rounded-2xl border-2 border-[#ead9c4] bg-[#fbf3e6] px-4 py-3.5 focus:border-[#d9582b] focus:outline-none">
+              <option value="">Select a package</option>
+              <option>Wedding Classic</option>
+              <option>Engagement Elegance</option>
+              <option>Birthday ballons</option>
+              <option>Baby Shower Pastel</option>
+              <option>Graduation Party</option>
+              <option>Corporate Clean</option>
+              <option>Custom theme</option>
+            </select>
+          </div>
+          <div class="flex min-w-[220px] flex-1 flex-col">
+            <label for="date" class="mb-2 text-xs font-bold uppercase tracking-wider text-[#6b5d52]">Event date</label>
+            <input id="date" type="date" required class="rounded-2xl border-2 border-[#ead9c4] bg-[#fbf3e6] px-4 py-3.5 focus:border-[#d9582b] focus:outline-none">
+          </div>
+          <div class="flex min-w-[220px] flex-1 flex-col">
+            <label for="time" class="mb-2 text-xs font-bold uppercase tracking-wider text-[#6b5d52]">Start time</label>
+            <input id="time" type="time" required class="rounded-2xl border-2 border-[#ead9c4] bg-[#fbf3e6] px-4 py-3.5 focus:border-[#d9582b] focus:outline-none">
+          </div>
+          <div class="flex min-w-[220px] flex-1 flex-col">
+            <label for="guests" class="mb-2 text-xs font-bold uppercase tracking-wider text-[#6b5d52]">Guest count</label>
+            <input id="guests" type="number" min="1" required class="rounded-2xl border-2 border-[#ead9c4] bg-[#fbf3e6] px-4 py-3.5 focus:border-[#d9582b] focus:outline-none">
+          </div>
+          <div class="flex min-w-[220px] flex-1 flex-col">
+            <label for="colors" class="mb-2 text-xs font-bold uppercase tracking-wider text-[#6b5d52]">Colors or theme</label>
+            <input id="colors" type="text" placeholder="e.g. gold and white" class="rounded-2xl border-2 border-[#ead9c4] bg-[#fbf3e6] px-4 py-3.5 focus:border-[#d9582b] focus:outline-none">
+          </div>
+          <div class="flex min-w-[220px] flex-1 flex-col">
+            <label for="addons" class="mb-2 text-xs font-bold uppercase tracking-wider text-[#6b5d52]">Add-ons (optional)</label>
+            <input id="addons" type="text" placeholder="e.g. extra balloon arch" class="rounded-2xl border-2 border-[#ead9c4] bg-[#fbf3e6] px-4 py-3.5 focus:border-[#d9582b] focus:outline-none">
+          </div>
+          <div class="flex w-full flex-col">
+            <label for="venue" class="mb-2 text-xs font-bold uppercase tracking-wider text-[#6b5d52]">Venue name and address</label>
+            <input id="venue" type="text" required class="rounded-2xl border-2 border-[#ead9c4] bg-[#fbf3e6] px-4 py-3.5 focus:border-[#d9582b] focus:outline-none">
+          </div>
+          <div class="flex w-full flex-col">
+            <label for="notes" class="mb-2 text-xs font-bold uppercase tracking-wider text-[#6b5d52]">Notes</label>
+            <textarea id="notes" placeholder="Anything else we should know" class="min-h-[90px] rounded-2xl border-2 border-[#ead9c4] bg-[#fbf3e6] px-4 py-3.5 focus:border-[#d9582b] focus:outline-none"></textarea>
+          </div>
+          <button type="submit" class="w-full rounded-full bg-[#d9582b] py-4 font-bold text-white hover:bg-[#a93d17]">Send request →</button>
+        </form>
+      </div>
+
+      <!-- !-----! CONTACT !-----! -->
+      
+      <div class="mt-20  items-center gap-6 border-t-2 border-[#1c1410] pt-12 space-y-2">
+         <h2 class="min-w-[280px] flex-[1.2] font-['Syne'] text-5xl font-extrabold">Contact us</h2>
+         <div class="flex flex-wrap">
+        <div class="min-w-[160px] flex-1 text-[15px]"><strong class="mb-1.5 block font-['Syne'] text-xs uppercase tracking-widest text-[#d9582b]">Phone</strong>+234 XXX XXX XXXX</div>
+        <div class="min-w-[160px] flex-1 text-[15px]"><strong class="mb-1.5 block font-['Syne'] text-xs uppercase tracking-widest text-[#d9582b]">WhatsApp</strong>+234 XXX XXX XXXX</div>
+        <div class="min-w-[160px] flex-1 text-[15px]"><strong class="mb-1.5 block font-['Syne'] text-xs uppercase tracking-widest text-[#d9582b]">Email</strong>hello@eventplan.example</div>
+        <div class="min-w-[160px] flex-1 text-[15px]"><strong class="mb-1.5 block font-['Syne'] text-xs uppercase tracking-widest text-[#d9582b]">Hours</strong>Mon to Sat, 9am to 6pm</div>
+      </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- !-----! FOOTER !-----! -->
+  <div class="bg-[#1c1410] text-sm text-[#cbbba8]">
+    <div class="mx-auto flex max-w-[1180px] flex-wrap justify-between gap-2 px-7 py-7">
+      <span>Eventplan, 2026</span>
+      <span>Food booking, decoration and booking in one place</span>
+    </div>
+  </div>
+
+  <!-- !-----! SCRIPT !-----! -->
+  <script>
+    // Filter buttons: show only packages in the chosen category
+    const filterButtons = document.querySelectorAll('.filter');
+    const packages = document.querySelectorAll('.package');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.classList.remove('bg-[#d9582b]', 'border-[#d9582b]', 'text-white');
+          b.classList.add('bg-[#fffdf8]', 'border-[#ead9c4]');
+        });
+        btn.classList.remove('bg-[#fffdf8]', 'border-[#ead9c4]');
+        btn.classList.add('bg-[#d9582b]', 'border-[#d9582b]', 'text-white');
+
+        const choice = btn.dataset.filter;
+        packages.forEach(p => {
+          p.style.display = (choice === 'all' || p.dataset.category === choice) ? '' : 'none';
+        });
+      });
+    });
+
+    document.querySelectorAll('[data-package]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.getElementById('package').value = btn.dataset.package;
+      });
+    });
+
+    // Send the form to WhatsApp
+    function sendRequest(event) {
+      event.preventDefault();
+      const v = id => document.getElementById(id).value || '-';
+    }
+  </script>
+
+</body>
+</html>

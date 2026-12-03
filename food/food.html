@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food booking | Eventplan</title>
+  <link rel="icon" href="favicon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#fbf3e6] font-['Inter'] text-[#1c1410]">
+  <!-- !-----! WHATSAPP BUTTON !-----! -->
+  <a href="https://wa.me/2348061789858" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"
+    class="fixed bottom-5 right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#25d366] shadow-lg hover:scale-110 transition">
+    <svg viewBox="0 0 32 32" width="30" height="30" fill="#fff" aria-hidden="true">
+      <path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.8 6.5L3 29l6.7-1.8c1.9 1 4.1 1.6 6.3 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3zm0 23.7c-2 0-3.9-.5-5.6-1.5l-.4-.2-4 1.1 1.1-3.9-.3-.4C5.7 19.9 5.2 18 5.2 16 5.2 10.1 10.1 5.2 16 5.2S26.8 10.1 26.8 16 21.9 26.7 16 26.7zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.3.2-1.5-.1-.2-.3-.3-.6-.4z" />
+    </svg>
+  </a>
+
+  <!-- !-----! NAVBAR !-----! -->
+  <div class="border-b border-[#ead9c4]">
+    <div class="mx-auto flex max-w-[1100px] items-center justify-between px-6 py-5">
+      <div class="flex items-center gap-3 font-['Syne'] text-2xl font-extrabold">
+        <img src="logo.png" alt="logo" class="h-9 w-9">
+        Event<span class="text-[#d9582b]">plan</span>
+      </div>
+      <div class="hidden gap-6 text-sm font-semibold md:flex">
+         <a href="../home/home.html" class="text-[#6b5d52] hover:text-[#1c1410]">Home</a>
+        <a href="../food/food.html" class="border-b-2 border-[#d9582b] pb-1">Food booking</a>
+        <a href="../decoration/decoration.html" class="text-[#6b5d52]">Decorations</a>
+        <a href="../my bookings/my bookings.html" class="text-[#6b5d52]">My bookings</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- !-----! HERO !-----! -->
+  <div class="mx-auto flex max-w-[1100px] flex-col gap-10 px-6 py-16 lg:flex-row lg:items-center">
+
+    <!-- Text -->
+    <div class="flex-1">
+      <p class="mb-3 text-xs font-bold uppercase tracking-widest text-[#d9582b]">Food booking</p>
+      <h1 class="mb-6 font-['Syne'] text-5xl font-extrabold leading-tight md:text-6xl">
+        Food <span class="text-[#d9582b]">booking</span>
+      </h1>
+      <p class="mb-8 max-w-[480px] text-lg text-[#6b5d52]">
+        African favourites, international dishes, snacks, and drinks. Pick your dishes and quantities, then choose the hour you want them served. Order at least 48 hours ahead.
+      </p>
+      <div class="flex flex-wrap gap-3">
+        <a href="#menu" class="rounded-full bg-[#1c1410] px-6 py-3 font-bold text-[#fbf3e6]">Browse the menu →</a>
+        <a href="#order" class="rounded-full border-2 border-[#1c1410] px-6 py-3 font-bold">Place an order</a>
+      </div>
+    </div>
+
+    <!-- Photos -->
+    <div class="flex flex-1 gap-3">
+      <img src="jollof%20rice.jpg" alt="Jollof rice" class="h-[300px] flex-1 rounded-2xl bg-[#8fa98b] object-cover" >
+      <img src="suya%20platter.jpg" alt="Suya platter" class="h-[300px] flex-1 rounded-2xl bg-[#8fa98b] object-cover">
+      <img src="samusa.jpg" alt="Samosa" class="h-[300px] flex-1 rounded-2xl bg-[#f4b942] object-cover" >
+    </div>
+
+  </div>
+
+  <!-- !-----! INFO ROW !-----! -->
+  <div class="border-y border-[#ead9c4] bg-white">
+    <div class="mx-auto flex max-w-[1100px] flex-wrap gap-4 px-6 py-6">
+      <div class="min-w-[200px] flex-1 rounded-2xl border border-[#ead9c4] bg-[#fffdf8] p-5">
+        <p class="mb-1 font-['Syne'] text-lg font-bold">Order 48 hours ahead</p>
+        <p class="text-sm text-[#6b5d52]">Earlier for large events</p>
+      </div>
+      <div class="min-w-[200px] flex-1 rounded-2xl border border-[#ead9c4] bg-[#fffdf8] p-5">
+        <p class="mb-1 font-['Syne'] text-lg font-bold">50% deposit to book</p>
+        <p class="text-sm text-[#6b5d52]">Balance due before the event</p>
+      </div>
+      <div class="min-w-[200px] flex-1 rounded-2xl border border-[#ead9c4] bg-[#fffdf8] p-5">
+        <p class="mb-1 font-['Syne'] text-lg font-bold">Delivery or pickup</p>
+        <p class="text-sm text-[#6b5d52]">Delivered hot, 1 hour before serving</p>
+      </div>
+      <div class="min-w-[200px] flex-1 rounded-2xl border border-[#ead9c4] bg-[#fffdf8] p-5">
+        <p class="mb-1 font-['Syne'] text-lg font-bold">Service area</p>
+        <p class="text-sm text-[#6b5d52]">[Your city and nearby areas]</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- !-----! MENU HEADING !-----! -->
+  <div id="menu" class="pt-14">
+    <div class="mx-auto max-w-[1100px] px-6">
+      <p class="mb-3 text-xs font-bold uppercase tracking-widest text-[#d9582b]">Our menu</p>
+      <h2 class="mb-3 font-['Syne'] text-4xl font-extrabold md:text-5xl">Menu</h2>
+      <p class="mb-8 max-w-[560px] text-[#6b5d52]">Prices are per tray. Serving sizes are estimates. Enter a quantity to add a dish to your order.</p>
+    </div>
+
+    <!-- !-----! FILTER BAR !-----! -->
+    <div class="sticky top-0 z-20 mb-10 border-b border-[#ead9c4] bg-[#fbf3e6] py-4">
+      <div class="mx-auto flex max-w-[1100px] flex-wrap justify-center gap-2 px-6">
+        <button class="filter rounded-full border-2 border-[#d9582b] bg-[#d9582b] px-4 py-2 text-sm font-bold text-white" data-filter="all">All</button>
+        <button class="filter rounded-full border-2 border-[#ead9c4] bg-[#fffdf8] px-4 py-2 text-sm font-bold" data-filter="african">African cuisine</button>
+        <button class="filter rounded-full border-2 border-[#ead9c4] bg-[#fffdf8] px-4 py-2 text-sm font-bold" data-filter="foreign">Foreign dishes</button>
+        <button class="filter rounded-full border-2 border-[#ead9c4] bg-[#fffdf8] px-4 py-2 text-sm font-bold" data-filter="snacks">Snacks</button>
+        <button class="filter rounded-full border-2 border-[#ead9c4] bg-[#fffdf8] px-4 py-2 text-sm font-bold" data-filter="drinks">Drinks</button>
+        <button class="filter rounded-full border-2 border-[#ead9c4] bg-[#fffdf8] px-4 py-2 text-sm font-bold" data-filter="dessert">Dessert</button>
+      </div>
+    </div>
+
+    <!-- !-----! DISH CARDS !-----! -->
+    <div class="mx-auto flex max-w-[1100px] flex-wrap gap-6 px-6">
+
+      <!-- African cuisine -->
+      <div class="dish flex w-full flex-col overflow-hidden rounded-2xl border border-[#ead9c4] bg-[#fffdf8] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]" data-category="african">
+        <img src="jollof%20rice.jpg" alt="Jollof rice" class="h-[180px] w-full bg-[#8fa98b] object-cover">
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="mb-2 font-['Syne'] text-xl font-bold">Jollof rice</h3>
+          <p class="mb-2 text-sm text-[#6b5d52]">Smoky party jollof with fried plantain.</p>
+          <p class="mb-4 text-sm text-[#6b5d52]">Serves 10 people</p>
+          <div class="mt-auto flex items-center justify-between">
+            <span class="font-['Syne'] text-2xl font-extrabold">₦45,000</span>
+            <label class="flex items-center gap-2 text-sm font-semibold">Qty
+              <input type="number" min="0" value="0" data-name="Jollof rice (serves 10)" data-price="45000" class="qty w-16 rounded-lg border-2 border-[#ead9c4] bg-[#fbf3e6] px-2 py-1.5 text-center">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="dish flex w-full flex-col overflow-hidden rounded-2xl border border-[#ead9c4] bg-[#fffdf8] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]" data-category="african">
+        <img src="EGUSI%20SOUP%20%2B%20FUFU.jpg" alt="Egusi soup with pounded yam" class="h-[180px] w-full bg-[#8fa98b] object-cover">
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="mb-2 font-['Syne'] text-xl font-bold">Egusi soup with pounded yam</h3>
+          <p class="mb-2 text-sm text-[#6b5d52]">Melon seed soup with spinach and assorted meat.</p>
+          <p class="mb-4 text-sm text-[#6b5d52]">Serves 10 people</p>
+          <div class="mt-auto flex items-center justify-between">
+            <span class="font-['Syne'] text-2xl font-extrabold">₦60,000</span>
+            <label class="flex items-center gap-2 text-sm font-semibold">Qty
+              <input type="number" min="0" value="0" data-name="Egusi soup with pounded yam (serves 10)" data-price="60000" class="qty w-16 rounded-lg border-2 border-[#ead9c4] bg-[#fbf3e6] px-2 py-1.5 text-center">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="dish flex w-full flex-col overflow-hidden rounded-2xl border border-[#ead9c4] bg-[#fffdf8] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]" data-category="african">
+        <img src="pepersoup.jpg" alt="Peppered goat meat pepper soup" class="h-[180px] w-full bg-[#8fa98b] object-cover">
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="mb-2 font-['Syne'] text-xl font-bold">Peppered goat meat pepper soup</h3>
+          <p class="mb-2 text-sm text-[#6b5d52]">A hot, aromatic broth with tender goat meat.</p>
+          <p class="mb-4 text-sm text-[#6b5d52]">Serves 10 people</p>
+          <div class="mt-auto flex items-center justify-between">
+            <span class="font-['Syne'] text-2xl font-extrabold">₦50,000</span>
+            <label class="flex items-center gap-2 text-sm font-semibold">Qty
+              <input type="number" min="0" value="0" data-name="Pepper soup (serves 10)" data-price="50000" class="qty w-16 rounded-lg border-2 border-[#ead9c4] bg-[#fbf3e6] px-2 py-1.5 text-center">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="dish flex w-full flex-col overflow-hidden rounded-2xl border border-[#ead9c4] bg-[#fffdf8] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]" data-category="african">
+        <img src="suya%20platter.jpg" alt="Suya platter" class="h-[180px] w-full bg-[#8fa98b] object-cover">
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="mb-2 font-['Syne'] text-xl font-bold">Suya platter</h3>
+          <p class="mb-2 text-sm text-[#6b5d52]">Thin beef skewers with yaji spice, served with onions and tomatoes.</p>
+          <p class="mb-4 text-sm text-[#6b5d52]">Serves 10 people</p>
+          <div class="mt-auto flex items-center justify-between">
+            <span class="font-['Syne'] text-2xl font-extrabold">₦55,000</span>
+            <label class="flex items-center gap-2 text-sm font-semibold">Qty
+              <input type="number" min="0" value="0" data-name="Suya platter (serves 10)" data-price="55000" class="qty w-16 rounded-lg border-2 border-[#ead9c4] bg-[#fbf3e6] px-2 py-1.5 text-center">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="dish flex w-full flex-col overflow-hidden rounded-2xl border border-[#ead9c4] bg-[#fffdf8] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]" data-category="african">
+        <img src="rice%20and%20stew.jpg" alt="Ofada rice and stew" class="h-[180px] w-full bg-[#8fa98b] object-cover">
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="mb-2 font-['Syne'] text-xl font-bold">Ofada rice and stew</h3>
+          <p class="mb-2 text-sm text-[#6b5d52]">Local rice served with a rich, peppery ayamase stew.</p>
+          <p class="mb-4 text-sm text-[#6b5d52]">Serves 10 people</p>
+          <div class="mt-auto flex items-center justify-between">
+            <span class="font-['Syne'] text-2xl font-extrabold">₦48,000</span>
+            <label class="flex items-center gap-2 text-sm font-semibold">Qty
+              <input type="number" min="0" value="0" data-name="Ofada rice and stew (serves 10)" data-price="48000" class="qty w-16 rounded-lg border-2 border-[#ead9c4] bg-[#fbf3e6] px-2 py-1.5 text-center">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="dish flex w-full flex-col overflow-hidden rounded-2xl border border-[#ead9c4] bg-[#fffdf8] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]" data-category="african">
+        <img src="Moi%20moi.jpg" alt="Moi moi" class="h-[180px] w-full bg-[#8fa98b] object-cover">
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="mb-2 font-['Syne'] text-xl font-bold">Moi moi</h3>
+          <p class="mb-2 text-sm text-[#6b5d52]">Steamed bean pudding with peppers, onions and eggs.</p>
+          <p class="mb-4 text-sm text-[#6b5d52]">Serves 10 people</p>
+          <div class="mt-auto flex items-center justify-between">
+            <span class="font-['Syne'] text-2xl font-extrabold">₦25,000</span>
+            <label class="flex items-center gap-2 text-sm font-semibold">Qty
+              <input type="number" min="0" value="0" data-name="Moi moi (serves 10)" data-price="25000" class="qty w-16 rounded-lg border-2 border-[#ead9c4] bg-[#fbf3e6] px-2 py-1.5 text-center">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Foreign dishes -->
+      <div class="dish flex w-full flex-col overflow-hidden rounded-2xl border border-[#ead9c4] bg-[#fffdf8] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]" data-category="foreign">
+        <img src="grilled%20chicked.jpg" alt="Grilled chicken with herb sauce" class="h-[180px] w-full bg-[#8fa98b] object-cover">
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="mb-2 font-['Syne'] text-xl font-bold">Grilled chicken with herb sauce</h3>
+          <p class="mb-2 text-sm text-[#6b5d52]">Herb-marinated chicken with a fresh sauce.</p>
+          <p class="mb-4 text-sm text-[#6b5d52]">Serves 10 people</p>
+          <div class="mt-auto flex items-center justify-between">
+            <span class="font-['Syne'] text-2xl font-extrabold">₦60,000</span>
+            <label class="flex items-center gap-2 text-sm font-semibold">Qty
+              <input type="number" min="0" value="0" data-name="Grilled chicken (serves 10)" data-price="60000" class="qty w-16 rounded-lg border-2 border-[#ead9c4] bg-[#fbf3e6] px-2 py-1.5 text-center">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="dish flex w-full flex-col overflow-hidden rounded-2xl border border-[#ead9c4] bg-[#fffdf8] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]" data-category="foreign">
+        <img src="Million%20Dollar%20Lasagna%20Recipe.jpg" alt="Lasagna" class="h-[180px] w-full bg-[#8fa98b] object-cover" >
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="mb-2 font-['Syne'] text-xl font-bold">Lasagna</h3>
+          <p class="mb-2 text-sm text-[#6b5d52]">Layers of pasta, beef ragu and béchamel, baked until golden.</p>
+          <p class="mb-4 text-sm text-[#6b5d52]">Serves 10 people</p>
+          <div class="mt-auto flex items-center justify-between">
+            <span class="font-['Syne'] text-2xl font-extrabold">₦70,000</span>
+            <label class="flex items-center gap-2 text-sm font-semibold">Qty
+              <input type="number" min="0" value="0" data-name="Lasagna (serves 10)" data-price="70000" class="qty w-16 rounded-lg border-2 border-[#ead9c4] bg-[#fbf3e6] px-2 py-1.5 text-center">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="dish flex w-full flex-col overflow-hidden rounded-2xl border border-[#ead9c4] bg-[#fffdf8] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]" data-category="foreign">
+        <img src="alfredo.jpg" alt="Creamy Alfredo pasta" class="h-[180px] w-full bg-[#8fa98b] object-cover">
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="mb-2 font-['Syne'] text-xl font-bold">Creamy Alfredo pasta</h3>
+          <p class="mb-2 text-sm text-[#6b5d52]">Fettuccine in parmesan cream sauce with grilled vegetables.</p>
+          <p class="mb-4 text-sm text-[#6b5d52]">Serves 10 people</p>
+          <div class="mt-auto flex items-center justify-between">
+            <span class="font-['Syne'] text-2xl font-extrabold">₦50,000</span>
+            <label class="flex items-center gap-2 text-sm font-semibold">Qty
+              <input type="number" min="0" value="0" data-name="Alfredo pasta (serves 10)" data-price="50000" class="qty w-16 rounded-lg border-2 border-[#ead9c4] bg-[#fbf3e6] px-2 py-1.5 text-center">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="dish flex w-full flex-col overflow-hidden rounded-2xl border border-[#ead9c4] bg-[#fffdf8] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]" data-category="foreign">
+        <img src="taco%20bar.jpg" alt="Beef taco bar" class="h-[180px] w-full bg-[#8fa98b] object-cover">
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="mb-2 font-['Syne'] text-xl font-bold">Beef taco bar</h3>
+          <p class="mb-2 text-sm text-[#6b5d52]">Soft tortillas with seasoned beef, salsa, guacamole and cheese.</p>
+          <p class="mb-4 text-sm text-[#6b5d52]">Serves 10 people</p>
+          <div class="mt-auto flex items-center justify-between">
+            <span class="font-['Syne'] text-2xl font-extrabold">₦65,000</span>
+            <label class="flex items-center gap-2 text-sm font-semibold">Qty
+              <input type="number" min="0" value="0" data-name="Beef taco bar (serves 10)" data-price="65000" class="qty w-16 rounded-lg border-2 border-[#ead9c4] bg-[#fbf3e6] px-2 py-1.5 text-center">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="dish flex w-full flex-col overflow-hidden rounded-2xl border border-[#ead9c4] bg-[#fffdf8] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]" data-category="foreign">
+        <img src="sushi.jpg" alt="Sushi platter" class="h-[180px] w-full bg-[#8fa98b] object-cover">
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="mb-2 font-['Syne'] text-xl font-bold">Sushi platter</h3>
+          <p class="mb-2 text-sm text-[#6b5d52]">Assorted rolls with cucumber, avocado and tuna or chicken.</p>
+          <p class="mb-4 text-sm text-[#6b5d52]">Serves 10 people</p>
+          <div class="mt-auto flex items-center justify-between">
+            <span class="font-['Syne'] text-2xl font-extrabold">₦90,000</span>
+            <label class="flex items-center gap-2 text-sm font-semibold">Qty
+              <input type="number" min="0" value="0" data-name="Sushi platter (serves 10)" data-price="90000" class="qty w-16 rounded-lg border-2 border-[#ead9c4] bg-[#fbf3e6] px-2 py-1.5 text-center">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="dish flex w-full flex-col overflow-hidden rounded-2xl border border-[#ead9c4] bg-[#fffdf8] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]" data-category="foreign">
+        <img src="Caesar%20salad.jpg" alt="Caesar salad bowl" class="h-[180px] w-full bg-[#8fa98b] object-cover">
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="mb-2 font-['Syne'] text-xl font-bold">Caesar salad bowl</h3>
+          <p class="mb-2 text-sm text-[#6b5d52]">Crisp romaine, parmesan, croutons and Caesar dressing.</p>
+          <p class="mb-4 text-sm text-[#6b5d52]">Serves 10 people</p>
+          <div class="mt-auto flex items-center justify-between">
+            <span class="font-['Syne'] text-2xl font-extrabold">₦45,000</span>
+            <label class="flex items-center gap-2 text-sm font-semibold">Qty
+              <input type="number" min="0" value="0" data-name="Caesar salad bowl (serves 10)" data-price="45000" class="qty w-16 rounded-lg border-2 border-[#ead9c4] bg-[#fbf3e6] px-2 py-1.5 text-center">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Snacks -->
+      <div class="dish flex w-full flex-col overflow-hidden rounded-2xl border border-[#ead9c4] bg-[#fffdf8] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]" data-category="snacks">
+        <img src="samusa.jpg" alt="Samosa and spring rolls" class="h-[180px] w-full bg-[#f4b942] object-cover">
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="mb-2 font-['Syne'] text-xl font-bold">Samosa and spring rolls</h3>
+          <p class="mb-2 text-sm text-[#6b5d52]">Meat samosa and vegetable spring rolls.</p>
+          <p class="mb-4 text-sm text-[#6b5d52]">Serves 10 people (about 4 pieces each)</p>
+          <div class="mt-auto flex items-center justify-between">
+            <span class="font-['Syne'] text-2xl font-extrabold">₦25,000</span>
+            <label class="flex items-center gap-2 text-sm font-semibold">Qty
+              <input type="number" min="0" value="0" data-name="Samosa and spring rolls (serves 10)" data-price="25000" class="qty w-16 rounded-lg border-2 border-[#ead9c4] bg-[#fbf3e6] px-2 py-1.5 text-center">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="dish flex w-full flex-col overflow-hidden rounded-2xl border border-[#ead9c4] bg-[#fffdf8] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]" data-category="snacks">
+        <img src="Nigeria%20puf%20puf.jpg" alt="Puff puff" class="h-[180px] w-full bg-[#f4b942] object-cover">
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="mb-2 font-['Syne'] text-xl font-bold">Puff puff</h3>
+          <p class="mb-2 text-sm text-[#6b5d52]">Soft, lightly sweet fried dough balls.</p>
+          <p class="mb-4 text-sm text-[#6b5d52]">Serves 10 people (about 4 pieces each)</p>
+          <div class="mt-auto flex items-center justify-between">
+            <span class="font-['Syne'] text-2xl font-extrabold">₦15,000</span>
+            <label class="flex items-center gap-2 text-sm font-semibold">Qty
+              <input type="number" min="0" value="0" data-name="Puff puff (serves 10)" data-price="15000" class="qty w-16 rounded-lg border-2 border-[#ead9c4] bg-[#fbf3e6] px-2 py-1.5 text-center">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="dish flex w-full flex-col overflow-hidden rounded-2xl border border-[#ead9c4] bg-[#fffdf8] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]" data-category="snacks">
+        <img src="chicken.jpg" alt="Chicken wings" class="h-[180px] w-full bg-[#f4b942] object-cover">
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="mb-2 font-['Syne'] text-xl font-bold">Chicken wings</h3>
+          <p class="mb-2 text-sm text-[#6b5d52]">Crispy wings tossed in a sweet chilli glaze.</p>
+          <p class="mb-4 text-sm text-[#6b5d52]">Serves 10 people (about 3 wings each)</p>
+          <div class="mt-auto flex items-center justify-between">
+            <span class="font-['Syne'] text-2xl font-extrabold">₦35,000</span>
+            <label class="flex items-center gap-2 text-sm font-semibold">Qty
+              <input type="number" min="0" value="0" data-name="Chicken wings (serves 10)" data-price="35000" class="qty w-16 rounded-lg border-2 border-[#ead9c4] bg-[#fbf3e6] px-2 py-1.5 text-center">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="dish flex w-full flex-col overflow-hidden rounded-2xl border border-[#ead9c4] bg-[#fffdf8] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]" data-category="snacks">
+        <img src="meatpie.jpg" alt="Meat pie and chin chin" class="h-[180px] w-full bg-[#f4b942] object-cover">
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="mb-2 font-['Syne'] text-xl font-bold">Meat pie and chin chin</h3>
+          <p class="mb-2 text-sm text-[#6b5d52]">Flaky pastry filled with minced meat, with crunchy chin chin.</p>
+          <p class="mb-4 text-sm text-[#6b5d52]">Serves 10 people (about 3 pieces each)</p>
+          <div class="mt-auto flex items-center justify-between">
+            <span class="font-['Syne'] text-2xl font-extrabold">₦32,000</span>
+            <label class="flex items-center gap-2 text-sm font-semibold">Qty
+              <input type="number" min="0" value="0" data-name="Meat pie and chin chin (serves 10)" data-price="32000" class="qty w-16 rounded-lg border-2 border-[#ead9c4] bg-[#fbf3e6] px-2 py-1.5 text-center">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Drinks -->
+      <div class="dish flex w-full flex-col overflow-hidden rounded-2xl border border-[#ead9c4] bg-[#fffdf8] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]" data-category="drinks">
+        <img src="Zobo%20drink%20-%20KikiFoodies.jpg" alt="Zobo jug" class="h-[180px] w-full bg-[#2ec4b6] object-cover">
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="mb-2 font-['Syne'] text-xl font-bold">Zobo jug</h3>
+          <p class="mb-2 text-sm text-[#6b5d52]">Chilled hibiscus drink with ginger and pineapple.</p>
+          <p class="mb-4 text-sm text-[#6b5d52]">Serves 10 people (about 5 litres)</p>
+          <div class="mt-auto flex items-center justify-between">
+            <span class="font-['Syne'] text-2xl font-extrabold">₦10,000</span>
+            <label class="flex items-center gap-2 text-sm font-semibold">Qty
+              <input type="number" min="0" value="0" data-name="Zobo jug (serves 10)" data-price="10000" class="qty w-16 rounded-lg border-2 border-[#ead9c4] bg-[#fbf3e6] px-2 py-1.5 text-center">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="dish flex w-full flex-col overflow-hidden rounded-2xl border border-[#ead9c4] bg-[#fffdf8] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]" data-category="drinks">
+        <img src="jug.jpg" alt="Chapman jug" class="h-[180px] w-full bg-[#2ec4b6] object-cover">
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="mb-2 font-['Syne'] text-xl font-bold">Chapman jug</h3>
+          <p class="mb-2 text-sm text-[#6b5d52]">A fruity mix of grenadine, citrus and cucumber.</p>
+          <p class="mb-4 text-sm text-[#6b5d52]">Serves 10 people (about 5 litres)</p>
+          <div class="mt-auto flex items-center justify-between">
+            <span class="font-['Syne'] text-2xl font-extrabold">₦12,000</span>
+            <label class="flex items-center gap-2 text-sm font-semibold">Qty
+              <input type="number" min="0" value="0" data-name="Chapman jug (serves 10)" data-price="12000" class="qty w-16 rounded-lg border-2 border-[#ead9c4] bg-[#fbf3e6] px-2 py-1.5 text-center">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="dish flex w-full flex-col overflow-hidden rounded-2xl border border-[#ead9c4] bg-[#fffdf8] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]" data-category="drinks">
+        <img src="soft%20drinks.jpg" alt="Soft drinks crate" class="h-[180px] w-full bg-[#2ec4b6] object-cover">
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="mb-2 font-['Syne'] text-xl font-bold">Soft drinks crate</h3>
+          <p class="mb-2 text-sm text-[#6b5d52]">Assorted soft drinks, chilled on request.</p>
+          <p class="mb-4 text-sm text-[#6b5d52]">Serves 10 people</p>
+          <div class="mt-auto flex items-center justify-between">
+            <span class="font-['Syne'] text-2xl font-extrabold">₦18,000</span>
+            <label class="flex items-center gap-2 text-sm font-semibold">Qty
+              <input type="number" min="0" value="0" data-name="Soft drinks crate (serves 10)" data-price="18000" class="qty w-16 rounded-lg border-2 border-[#ead9c4] bg-[#fbf3e6] px-2 py-1.5 text-center">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dessert -->
+      <div class="dish flex w-full flex-col overflow-hidden rounded-2xl border border-[#ead9c4] bg-[#fffdf8] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]" data-category="dessert">
+        <img src="fruit%20salad.jpg" alt="Fruit salad" class="h-[180px] w-full bg-[#e9b8a0] object-cover" >
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="mb-2 font-['Syne'] text-xl font-bold">Fruit salad</h3>
+          <p class="mb-2 text-sm text-[#6b5d52]">Fresh seasonal fruit with a light honey dressing.</p>
+          <p class="mb-4 text-sm text-[#6b5d52]">Serves 10 people</p>
+          <div class="mt-auto flex items-center justify-between">
+            <span class="font-['Syne'] text-2xl font-extrabold">₦20,000</span>
+            <label class="flex items-center gap-2 text-sm font-semibold">Qty
+              <input type="number" min="0" value="0" data-name="Fruit salad (serves 10)" data-price="20000" class="qty w-16 rounded-lg border-2 border-[#ead9c4] bg-[#fbf3e6] px-2 py-1.5 text-center">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="dish flex w-full flex-col overflow-hidden rounded-2xl border border-[#ead9c4] bg-[#fffdf8] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]" data-category="dessert">
+        <img src="cake.jpg" alt="Chocolate cake box" class="h-[180px] w-full bg-[#e9b8a0] object-cover" >
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="mb-2 font-['Syne'] text-xl font-bold">Chocolate cake box</h3>
+          <p class="mb-2 text-sm text-[#6b5d52]">Rich chocolate cake with cream frosting, sliced and boxed.</p>
+          <p class="mb-4 text-sm text-[#6b5d52]">Serves 12 people</p>
+          <div class="mt-auto flex items-center justify-between">
+            <span class="font-['Syne'] text-2xl font-extrabold">₦35,000</span>
+            <label class="flex items-center gap-2 text-sm font-semibold">Qty
+              <input type="number" min="0" value="0" data-name="Chocolate cake box (serves 12)" data-price="35000" class="qty w-16 rounded-lg border-2 border-[#ead9c4] bg-[#fbf3e6] px-2 py-1.5 text-center">
+            </label>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- !-----! ORDER FORM AND SUMMARY !-----! -->
+  <div id="order" class="mx-auto max-w-[1100px] px-6 pb-16 pt-24">
+    <p class="mb-3 text-xs font-bold uppercase tracking-widest text-[#d9582b]">Order summary and request</p>
+    <h2 class="mb-3 font-['Syne'] text-4xl font-extrabold md:text-5xl">Place your order</h2>
+    <p class="mb-10 text-[#6b5d52]">Add quantities above, then fill in your details to send your order.</p>
+
+    <div class="flex flex-col overflow-hidden rounded-3xl border border-[#ead9c4] bg-[#fffdf8] lg:flex-row">
+
+      <!-- Summary -->
+      <div class="flex flex-1 flex-col gap-6 bg-[#d9582b] p-8 text-white md:p-10">
+        <div>
+          <p class="mb-2 text-xs font-bold uppercase tracking-widest text-[#fff3d6]">Your order</p>
+          <h3 class="font-['Syne'] text-3xl font-extrabold">Order summary</h3>
+        </div>
+
+        <div id="order-list">
+          <div class="opacity-90">No dishes added yet.</div>
+        </div>
+
+        <div class="mt-auto flex flex-col gap-2 border-t border-white/30 pt-4">
+          <div class="flex justify-between"><span>Subtotal</span><span id="subtotal">₦0</span></div>
+          <div class="flex justify-between"><span>Deposit (50%)</span><span id="deposit">₦0</span></div>
+          <div class="flex justify-between font-['Syne'] text-2xl font-extrabold"><span>Total</span><span id="total">₦0</span></div>
+          <p class="mt-2 text-sm opacity-90">Minimum order: ₦30,000. Delivery fee is confirmed when you send your order.</p>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <form class="flex flex-[1.3] flex-wrap gap-4 p-8 md:p-10">
+        <div class="flex min-w-[220px] flex-1 flex-col">
+          <label for="fname" class="mb-2 text-xs font-bold uppercase tracking-wider text-[#6b5d52]">Full name</label>
+          <input id="fname" type="text" placeholder="John Doe" required class="rounded-xl border-2 border-[#ead9c4] bg-[#fbf3e6] px-4 py-3">
+        </div>
+        <div class="flex min-w-[220px] flex-1 flex-col">
+          <label for="phone" class="mb-2 text-xs font-bold uppercase tracking-wider text-[#6b5d52]">Phone / WhatsApp</label>
+          <input id="phone" type="tel" placeholder="+234 XXX XXX XXXX" required class="rounded-xl border-2 border-[#ead9c4] bg-[#fbf3e6] px-4 py-3">
+        </div>
+        <div class="flex min-w-[220px] flex-1 flex-col">
+          <label for="email" class="mb-2 text-xs font-bold uppercase tracking-wider text-[#6b5d52]">Email (optional)</label>
+          <input id="email" type="email" placeholder="hello@eventplan.example" class="rounded-xl border-2 border-[#ead9c4] bg-[#fbf3e6] px-4 py-3">
+        </div>
+        <div class="flex min-w-[220px] flex-1 flex-col">
+          <label for="service" class="mb-2 text-xs font-bold uppercase tracking-wider text-[#6b5d52]">Delivery or pickup</label>
+          <select id="service" required class="rounded-xl border-2 border-[#ead9c4] bg-[#fbf3e6] px-4 py-3">
+            <option value="">Select one</option>
+            <option>Delivery</option>
+            <option>Pickup</option>
+          </select>
+        </div>
+        <div class="flex min-w-[220px] flex-1 flex-col">
+          <label for="date" class="mb-2 text-xs font-bold uppercase tracking-wider text-[#6b5d52]">Event date</label>
+          <input id="date" type="date" required class="rounded-xl border-2 border-[#ead9c4] bg-[#fbf3e6] px-4 py-3">
+        </div>
+        <div class="flex min-w-[220px] flex-1 flex-col">
+          <label for="time" class="mb-2 text-xs font-bold uppercase tracking-wider text-[#6b5d52]">Serve food at</label>
+          <input id="time" type="time" required class="rounded-xl border-2 border-[#ead9c4] bg-[#fbf3e6] px-4 py-3">
+        </div>
+        <div class="flex min-w-[220px] flex-1 flex-col">
+          <label for="count" class="mb-2 text-xs font-bold uppercase tracking-wider text-[#6b5d52]">Guest count</label>
+          <input id="count" type="number" min="1" required class="rounded-xl border-2 border-[#ead9c4] bg-[#fbf3e6] px-4 py-3">
+        </div>
+        <div class="flex min-w-[220px] flex-1 flex-col">
+          <label for="equipment" class="mb-2 text-xs font-bold uppercase tracking-wider text-[#6b5d52]">Serving equipment (optional)</label>
+          <input id="equipment" type="text" placeholder="e.g. 2 chafing dishes and plate" class="rounded-xl border-2 border-[#ead9c4] bg-[#fbf3e6] px-4 py-3">
+        </div>
+        <div class="flex w-full flex-col">
+          <label for="address" class="mb-2 text-xs font-bold uppercase tracking-wider text-[#6b5d52]">Delivery address (if delivery)</label>
+          <input id="address" type="text" class="rounded-xl border-2 border-[#ead9c4] bg-[#fbf3e6] px-4 py-3">
+        </div>
+        <div class="flex w-full flex-col">
+          <label for="allergies" class="mb-2 text-xs font-bold uppercase tracking-wider text-[#6b5d52]">Allergies or dietary needs</label>
+          <input id="allergies" type="text" placeholder="e.g. no nuts, vegetarian guests" class="rounded-xl border-2 border-[#ead9c4] bg-[#fbf3e6] px-4 py-3">
+        </div>
+        <div class="flex w-full flex-col">
+          <label for="notes" class="mb-2 text-xs font-bold uppercase tracking-wider text-[#6b5d52]">Notes</label>
+          <textarea id="notes" placeholder="Anything else we should know" class="min-h-[90px] rounded-xl border-2 border-[#ead9c4] bg-[#fbf3e6] px-4 py-3"></textarea>
+        </div>
+        <button type="submit" class="w-full rounded-full bg-[#d9582b] py-4 font-bold text-white">Send request →</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- !-----! FOOTER !-----! -->
+  <div class="bg-[#1c1410] text-sm text-[#cbbba8]">
+    <div class="mx-auto flex max-w-[1100px] flex-wrap justify-between gap-2 px-6 py-6">
+      <span>Eventplan, 2026</span>
+      <span>Food booking, decoration and booking in one place</span>
+    </div>
+  </div>
+
+
+</body>
+</html>
